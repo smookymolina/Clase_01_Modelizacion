@@ -4,7 +4,8 @@
 #
 # Flujo: físico -> matemático -> computacional -> ajuste -> interpretación
 #
-# Autor: (Tu nombre / Curso)
+# Autor: Ing. Jair Molina Arce - Modelización Aeroespacial
+# Fecha: Junio 2024
 # ============================================================
 
 from __future__ import annotations
