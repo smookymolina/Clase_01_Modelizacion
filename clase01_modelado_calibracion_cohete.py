@@ -12,7 +12,6 @@ from __future__ import annotations
 
 import numpy as np
 import matplotlib.pyplot as plt
-
 # (Opcional) SciPy será útil en clases posteriores (ODE/optimización)
 # import scipy as sp
 
