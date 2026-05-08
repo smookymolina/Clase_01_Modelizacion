@@ -180,7 +180,7 @@ def main():
         "g": 9.81,       # [m/s^2]
         "rho": 1.225,    # [kg/m^3] densidad a nivel del mar (constante aquí)
         "T_acc": 35.0,   # [m/s^2] empuje efectivo por masa (didáctico)
-        "t_burn": 2.2,   # [s]
+        "t_burn": 3,   # [s]
         "k": 0.0,        # [m^2/kg] se ajusta
         "h_min": 0.0,    # [m]
     }
